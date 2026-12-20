@@ -7,11 +7,13 @@
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/MSD-ui/LeetCode-0xDEAD/tree/master/0062-unique-paths) |
+| [0368-largest-divisible-subset](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0368-largest-divisible-subset) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/MSD-ui/LeetCode-0xDEAD/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/MSD-ui/LeetCode-0xDEAD/tree/master/0063-unique-paths-ii) |
+| [0368-largest-divisible-subset](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0368-largest-divisible-subset) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/MSD-ui/LeetCode-0xDEAD/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/MSD-ui/LeetCode-0xDEAD/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 ## Combinatorics
@@ -22,6 +24,7 @@
 |  |
 | ------- |
 | [0063-unique-paths-ii](https://github.com/MSD-ui/LeetCode-0xDEAD/tree/master/0063-unique-paths-ii) |
+| [0368-largest-divisible-subset](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0368-largest-divisible-subset) |
 | [0980-unique-paths-iii](https://github.com/MSD-ui/LeetCode-0xDEAD/tree/master/0980-unique-paths-iii) |
 ## Matrix
 |  |
@@ -70,4 +73,8 @@
 |  |
 | ------- |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/MSD-ui/LeetCode-0xDEAD/tree/master/1976-number-of-ways-to-arrive-at-destination) |
+## Sorting
+|  |
+| ------- |
+| [0368-largest-divisible-subset](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0368-largest-divisible-subset) |
 <!---LeetCode Topics End-->
