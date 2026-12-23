@@ -26,6 +26,7 @@
 | ------- |
 | [0063-unique-paths-ii](https://github.com/MSD-ui/LeetCode-0xDEAD/tree/master/0063-unique-paths-ii) |
 | [0368-largest-divisible-subset](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0368-largest-divisible-subset) |
+| [0721-accounts-merge](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0721-accounts-merge) |
 | [0980-unique-paths-iii](https://github.com/MSD-ui/LeetCode-0xDEAD/tree/master/0980-unique-paths-iii) |
 | [2104-sum-of-subarray-ranges](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/2104-sum-of-subarray-ranges) |
 ## Matrix
@@ -48,12 +49,14 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0721-accounts-merge](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0721-accounts-merge) |
 | [0743-network-delay-time](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/MSD-ui/LeetCode-0xDEAD/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/1319-number-of-operations-to-make-network-connected) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0721-accounts-merge](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0721-accounts-merge) |
 | [0743-network-delay-time](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/MSD-ui/LeetCode-0xDEAD/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/1319-number-of-operations-to-make-network-connected) |
@@ -91,6 +94,7 @@
 |  |
 | ------- |
 | [0368-largest-divisible-subset](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0368-largest-divisible-subset) |
+| [0721-accounts-merge](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0721-accounts-merge) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Stack
 |  |
@@ -111,14 +115,17 @@
 ## Union-Find
 |  |
 | ------- |
+| [0721-accounts-merge](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0721-accounts-merge) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/1319-number-of-operations-to-make-network-connected) |
 ## Hash Table
 |  |
 | ------- |
+| [0721-accounts-merge](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0721-accounts-merge) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## String
 |  |
 | ------- |
+| [0721-accounts-merge](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0721-accounts-merge) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Greedy
 |  |
