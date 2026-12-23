@@ -29,6 +29,7 @@
 | [0063-unique-paths-ii](https://github.com/MSD-ui/LeetCode-0xDEAD/tree/master/0063-unique-paths-ii) |
 | [0368-largest-divisible-subset](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0368-largest-divisible-subset) |
 | [0494-target-sum](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0494-target-sum) |
+| [0506-relative-ranks](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0506-relative-ranks) |
 | [0721-accounts-merge](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0721-accounts-merge) |
 | [0980-unique-paths-iii](https://github.com/MSD-ui/LeetCode-0xDEAD/tree/master/0980-unique-paths-iii) |
 | [2104-sum-of-subarray-ranges](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/2104-sum-of-subarray-ranges) |
@@ -78,6 +79,7 @@
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0506-relative-ranks](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0506-relative-ranks) |
 | [0743-network-delay-time](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/MSD-ui/LeetCode-0xDEAD/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Shortest Path
@@ -101,6 +103,7 @@
 |  |
 | ------- |
 | [0368-largest-divisible-subset](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0368-largest-divisible-subset) |
+| [0506-relative-ranks](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0506-relative-ranks) |
 | [0721-accounts-merge](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0721-accounts-merge) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Stack
