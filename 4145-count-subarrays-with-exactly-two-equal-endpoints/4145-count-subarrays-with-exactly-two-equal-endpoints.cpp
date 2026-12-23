@@ -8,10 +8,7 @@ public:
         for(int i=0;i<n;i++)
         {
             if(mp.count(nums[i])) ans++;
-            else 
-            {
-                mp[nums[i]]++;
-            }
+            else mp[nums[i]]++;
         }
         return ans;
     }
