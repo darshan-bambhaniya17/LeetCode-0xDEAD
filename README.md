@@ -8,6 +8,7 @@
 | ------- |
 | [0062-unique-paths](https://github.com/MSD-ui/LeetCode-0xDEAD/tree/master/0062-unique-paths) |
 | [0368-largest-divisible-subset](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0368-largest-divisible-subset) |
+| [3986-number-of-elapsed-seconds-between-two-times](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/3986-number-of-elapsed-seconds-between-two-times) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -131,6 +132,7 @@
 | ------- |
 | [0721-accounts-merge](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0721-accounts-merge) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3986-number-of-elapsed-seconds-between-two-times](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/3986-number-of-elapsed-seconds-between-two-times) |
 ## Greedy
 |  |
 | ------- |
