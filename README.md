@@ -49,6 +49,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0684-redundant-connection](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0684-redundant-connection) |
 | [0721-accounts-merge](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0721-accounts-merge) |
 | [0743-network-delay-time](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/MSD-ui/LeetCode-0xDEAD/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -56,6 +57,7 @@
 ## Breadth-First Search
 |  |
 | ------- |
+| [0684-redundant-connection](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0684-redundant-connection) |
 | [0721-accounts-merge](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0721-accounts-merge) |
 | [0743-network-delay-time](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/MSD-ui/LeetCode-0xDEAD/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -63,6 +65,7 @@
 ## Graph Theory
 |  |
 | ------- |
+| [0684-redundant-connection](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0684-redundant-connection) |
 | [0743-network-delay-time](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/MSD-ui/LeetCode-0xDEAD/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/1319-number-of-operations-to-make-network-connected) |
@@ -115,6 +118,7 @@
 ## Union-Find
 |  |
 | ------- |
+| [0684-redundant-connection](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0684-redundant-connection) |
 | [0721-accounts-merge](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0721-accounts-merge) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/1319-number-of-operations-to-make-network-connected) |
 ## Hash Table
