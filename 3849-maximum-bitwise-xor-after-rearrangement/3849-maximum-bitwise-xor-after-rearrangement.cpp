@@ -10,6 +10,7 @@ public:
             else one++;
         }
 
+        string ans="";
         for(int i=0;i<n;i++)
         {
             if(s[i]=='0')
@@ -39,11 +40,6 @@ public:
                     one--;
                 }
             }
-        }
-
-        string ans="";
-        for(int i=0;i<n;i++)
-        {
             int x=s[i]-'0';
             int y=t[i]-'0';
             ans+=(x^y)+'0';
