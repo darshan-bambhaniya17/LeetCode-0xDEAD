@@ -42,9 +42,9 @@ public:
             }
             int x=s[i]-'0';
             int y=t[i]-'0';
-            ans+=(x^y)+'0';
+            s[i]=(x^y)+'0';
         }
 
-        return ans;
+        return s;
     }
 };
