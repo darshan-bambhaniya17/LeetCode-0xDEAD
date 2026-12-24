@@ -29,6 +29,7 @@
 |  |
 | ------- |
 | [0063-unique-paths-ii](https://github.com/MSD-ui/LeetCode-0xDEAD/tree/master/0063-unique-paths-ii) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0368-largest-divisible-subset](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0368-largest-divisible-subset) |
 | [0494-target-sum](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0494-target-sum) |
 | [0506-relative-ranks](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0506-relative-ranks) |
@@ -169,6 +170,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0653-two-sum-iv-input-is-a-bst) |
 ## Tree
 |  |
@@ -177,6 +179,7 @@
 ## Binary Search Tree
 |  |
 | ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0653-two-sum-iv-input-is-a-bst) |
 ## Binary Tree
 |  |
