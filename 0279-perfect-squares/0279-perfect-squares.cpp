@@ -16,7 +16,7 @@ private:
 public:
     int numSquares(int n) {
         int m = sqrt(n);
-        vector<vector<int>> dp(m + 2, vector<int>(n + 1, -1));
+        vector<vector<int>> dp(m + 1, vector<int>(n + 1, -1));
         return solve(1, n, dp);
     }
 };
