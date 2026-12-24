@@ -7,6 +7,7 @@
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/MSD-ui/LeetCode-0xDEAD/tree/master/0062-unique-paths) |
+| [0279-perfect-squares](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0279-perfect-squares) |
 | [0368-largest-divisible-subset](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0368-largest-divisible-subset) |
 | [3986-number-of-elapsed-seconds-between-two-times](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/3986-number-of-elapsed-seconds-between-two-times) |
 ## Dynamic Programming
@@ -14,6 +15,7 @@
 | ------- |
 | [0062-unique-paths](https://github.com/MSD-ui/LeetCode-0xDEAD/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/MSD-ui/LeetCode-0xDEAD/tree/master/0063-unique-paths-ii) |
+| [0279-perfect-squares](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0279-perfect-squares) |
 | [0368-largest-divisible-subset](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0368-largest-divisible-subset) |
 | [0494-target-sum](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0494-target-sum) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/MSD-ui/LeetCode-0xDEAD/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -62,6 +64,7 @@
 ## Breadth-First Search
 |  |
 | ------- |
+| [0279-perfect-squares](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0279-perfect-squares) |
 | [0684-redundant-connection](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0684-redundant-connection) |
 | [0721-accounts-merge](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0721-accounts-merge) |
 | [0743-network-delay-time](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0743-network-delay-time) |
@@ -150,9 +153,14 @@
 ## Knapsack Problem
 |  |
 | ------- |
+| [0279-perfect-squares](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0279-perfect-squares) |
 | [0494-target-sum](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0494-target-sum) |
 ## 0-1 Knapsack
 |  |
 | ------- |
 | [0494-target-sum](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0494-target-sum) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0279-perfect-squares) |
 <!---LeetCode Topics End-->
