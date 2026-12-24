@@ -2,37 +2,41 @@ class Solution {
 public:
     string maximumXor(string s, string t) {
         int n=s.size();
-        unordered_map<char,int>mp;
 
-        for(int i=0;i<n;i++) mp[t[i]]++;
+        int zero=0,one=0;
+        for(int i=0;i<n;i++) 
+        {
+            if(t[i]=='0') zero++;
+            else one++;
+        }
 
         for(int i=0;i<n;i++)
         {
             if(s[i]=='0')
             {
-                if(mp['1']>0) 
+                if(one) 
                 {
                     t[i]='1';
-                    mp['1']--;
+                    one--;
                 }
                 else 
                 {
                     t[i]='0';
-                    mp['0']--;
+                    zero--;
                 }
             }
 
             else
             {
-                if(mp['0']>0) 
+                if(zero>0) 
                 {
                     t[i]='0';
-                    mp['0']--;
+                    zero--;
                 }
                 else 
                 {
                     t[i]='1';
-                    mp['1']--;
+                    one--;
                 }
             }
         }
@@ -40,9 +44,9 @@ public:
         string ans="";
         for(int i=0;i<n;i++)
         {
-            int one=s[i]-'0';
-            int two=t[i]-'0';
-            ans+=(one^two)+'0';
+            int x=s[i]-'0';
+            int y=t[i]-'0';
+            ans+=(x^y)+'0';
         }
 
         return ans;
