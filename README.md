@@ -50,6 +50,7 @@
 |  |
 | ------- |
 | [0980-unique-paths-iii](https://github.com/MSD-ui/LeetCode-0xDEAD/tree/master/0980-unique-paths-iii) |
+| [3849-maximum-bitwise-xor-after-rearrangement](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/3849-maximum-bitwise-xor-after-rearrangement) |
 ## Hamiltonian Path
 |  |
 | ------- |
@@ -145,11 +146,13 @@
 | ------- |
 | [0721-accounts-merge](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0721-accounts-merge) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3849-maximum-bitwise-xor-after-rearrangement](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/3849-maximum-bitwise-xor-after-rearrangement) |
 | [3986-number-of-elapsed-seconds-between-two-times](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/3986-number-of-elapsed-seconds-between-two-times) |
 ## Greedy
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3849-maximum-bitwise-xor-after-rearrangement](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/3849-maximum-bitwise-xor-after-rearrangement) |
 ## Counting
 |  |
 | ------- |
