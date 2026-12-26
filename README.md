@@ -40,6 +40,7 @@
 | [0740-delete-and-earn](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0740-delete-and-earn) |
 | [0980-unique-paths-iii](https://github.com/MSD-ui/LeetCode-0xDEAD/tree/master/0980-unique-paths-iii) |
 | [2104-sum-of-subarray-ranges](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/2104-sum-of-subarray-ranges) |
+| [3842-toggle-light-bulbs](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/3842-toggle-light-bulbs) |
 ## Matrix
 |  |
 | ------- |
@@ -119,6 +120,7 @@
 | [0506-relative-ranks](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0506-relative-ranks) |
 | [0721-accounts-merge](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0721-accounts-merge) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/3842-toggle-light-bulbs) |
 ## Stack
 |  |
 | ------- |
@@ -148,6 +150,7 @@
 | [0721-accounts-merge](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0721-accounts-merge) |
 | [0740-delete-and-earn](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0740-delete-and-earn) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -195,4 +198,8 @@
 |  |
 | ------- |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0653-two-sum-iv-input-is-a-bst) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
