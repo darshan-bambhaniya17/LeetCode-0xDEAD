@@ -9,6 +9,7 @@
 | [0062-unique-paths](https://github.com/MSD-ui/LeetCode-0xDEAD/tree/master/0062-unique-paths) |
 | [0279-perfect-squares](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0279-perfect-squares) |
 | [0368-largest-divisible-subset](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0368-largest-divisible-subset) |
+| [1903-largest-odd-number-in-string](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/1903-largest-odd-number-in-string) |
 | [3894-traffic-signal-color](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/3894-traffic-signal-color) |
 | [3986-number-of-elapsed-seconds-between-two-times](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/3986-number-of-elapsed-seconds-between-two-times) |
 ## Dynamic Programming
@@ -159,6 +160,7 @@
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0721-accounts-merge](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0721-accounts-merge) |
+| [1903-largest-odd-number-in-string](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/1903-largest-odd-number-in-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3849-maximum-bitwise-xor-after-rearrangement](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/3849-maximum-bitwise-xor-after-rearrangement) |
 | [3894-traffic-signal-color](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/3894-traffic-signal-color) |
@@ -166,6 +168,7 @@
 ## Greedy
 |  |
 | ------- |
+| [1903-largest-odd-number-in-string](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/1903-largest-odd-number-in-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3849-maximum-bitwise-xor-after-rearrangement](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/3849-maximum-bitwise-xor-after-rearrangement) |
 ## Counting
