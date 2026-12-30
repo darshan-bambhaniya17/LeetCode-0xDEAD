@@ -17,6 +17,7 @@
 | ------- |
 | [0022-generate-parentheses](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0042-trapping-rain-water) |
 | [0062-unique-paths](https://github.com/MSD-ui/LeetCode-0xDEAD/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/MSD-ui/LeetCode-0xDEAD/tree/master/0063-unique-paths-ii) |
 | [0279-perfect-squares](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0279-perfect-squares) |
@@ -35,6 +36,7 @@
 | ------- |
 | [0039-combination-sum](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0040-combination-sum-ii) |
+| [0042-trapping-rain-water](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0042-trapping-rain-water) |
 | [0063-unique-paths-ii](https://github.com/MSD-ui/LeetCode-0xDEAD/tree/master/0063-unique-paths-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0368-largest-divisible-subset](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0368-largest-divisible-subset) |
@@ -134,10 +136,12 @@
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0042-trapping-rain-water) |
 | [2104-sum-of-subarray-ranges](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/2104-sum-of-subarray-ranges) |
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0042-trapping-rain-water) |
 | [2104-sum-of-subarray-ranges](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/2104-sum-of-subarray-ranges) |
 ## Bellman–Ford Algorithm
 |  |
@@ -205,6 +209,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0042-trapping-rain-water) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0653-two-sum-iv-input-is-a-bst) |
 ## Tree
