@@ -181,6 +181,7 @@
 |  |
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0451-sort-characters-by-frequency) |
+| [1603-design-parking-system](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/1603-design-parking-system) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Knapsack Problem
 |  |
@@ -216,10 +217,15 @@
 ## Simulation
 |  |
 | ------- |
+| [1603-design-parking-system](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/1603-design-parking-system) |
 | [3842-toggle-light-bulbs](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/3894-traffic-signal-color) |
 ## Bucket Sort
 |  |
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0451-sort-characters-by-frequency) |
+## Design
+|  |
+| ------- |
+| [1603-design-parking-system](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/1603-design-parking-system) |
 <!---LeetCode Topics End-->
