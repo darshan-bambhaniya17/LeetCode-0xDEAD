@@ -46,6 +46,7 @@
 | [0721-accounts-merge](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0721-accounts-merge) |
 | [0740-delete-and-earn](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0740-delete-and-earn) |
 | [0980-unique-paths-iii](https://github.com/MSD-ui/LeetCode-0xDEAD/tree/master/0980-unique-paths-iii) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/2104-sum-of-subarray-ranges) |
 | [3842-toggle-light-bulbs](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/3842-toggle-light-bulbs) |
 ## Matrix
@@ -166,6 +167,7 @@
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0721-accounts-merge](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0721-accounts-merge) |
 | [0740-delete-and-earn](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0740-delete-and-earn) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2374-node-with-highest-edge-score](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/2374-node-with-highest-edge-score) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/3842-toggle-light-bulbs) |
@@ -179,6 +181,7 @@
 | [0451-sort-characters-by-frequency](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0451-sort-characters-by-frequency) |
 | [0721-accounts-merge](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0721-accounts-merge) |
 | [1903-largest-odd-number-in-string](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/1903-largest-odd-number-in-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3849-maximum-bitwise-xor-after-rearrangement](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/3849-maximum-bitwise-xor-after-rearrangement) |
 | [3894-traffic-signal-color](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/3894-traffic-signal-color) |
@@ -195,6 +198,7 @@
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0451-sort-characters-by-frequency) |
 | [1603-design-parking-system](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/1603-design-parking-system) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Knapsack Problem
 |  |
