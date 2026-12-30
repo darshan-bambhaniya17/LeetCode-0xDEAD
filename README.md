@@ -96,6 +96,7 @@
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0451-sort-characters-by-frequency](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0451-sort-characters-by-frequency) |
 | [0506-relative-ranks](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0506-relative-ranks) |
 | [0743-network-delay-time](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/MSD-ui/LeetCode-0xDEAD/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -120,6 +121,7 @@
 |  |
 | ------- |
 | [0368-largest-divisible-subset](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0368-largest-divisible-subset) |
+| [0451-sort-characters-by-frequency](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0451-sort-characters-by-frequency) |
 | [0506-relative-ranks](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0506-relative-ranks) |
 | [0721-accounts-merge](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0721-accounts-merge) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -150,6 +152,7 @@
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0451-sort-characters-by-frequency](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0451-sort-characters-by-frequency) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0721-accounts-merge](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0721-accounts-merge) |
 | [0740-delete-and-earn](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0740-delete-and-earn) |
@@ -159,6 +162,7 @@
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0451-sort-characters-by-frequency](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0451-sort-characters-by-frequency) |
 | [0721-accounts-merge](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0721-accounts-merge) |
 | [1903-largest-odd-number-in-string](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/1903-largest-odd-number-in-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -174,6 +178,7 @@
 ## Counting
 |  |
 | ------- |
+| [0451-sort-characters-by-frequency](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0451-sort-characters-by-frequency) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Knapsack Problem
 |  |
@@ -211,4 +216,8 @@
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/3894-traffic-signal-color) |
+## Bucket Sort
+|  |
+| ------- |
+| [0451-sort-characters-by-frequency](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0451-sort-characters-by-frequency) |
 <!---LeetCode Topics End-->
