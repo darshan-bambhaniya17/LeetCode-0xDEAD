@@ -93,6 +93,7 @@
 | [1319-number-of-operations-to-make-network-connected](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/MSD-ui/LeetCode-0xDEAD/tree/master/1976-number-of-ways-to-arrive-at-destination) |
+| [2374-node-with-highest-edge-score](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/2374-node-with-highest-edge-score) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -156,6 +157,7 @@
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0721-accounts-merge](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0721-accounts-merge) |
 | [0740-delete-and-earn](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0740-delete-and-earn) |
+| [2374-node-with-highest-edge-score](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/2374-node-with-highest-edge-score) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/3842-toggle-light-bulbs) |
 ## String
