@@ -16,6 +16,7 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0022-generate-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0032-longest-valid-parentheses) |
 | [0062-unique-paths](https://github.com/MSD-ui/LeetCode-0xDEAD/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/MSD-ui/LeetCode-0xDEAD/tree/master/0063-unique-paths-ii) |
 | [0279-perfect-squares](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0279-perfect-squares) |
@@ -132,6 +133,7 @@
 ## Stack
 |  |
 | ------- |
+| [0032-longest-valid-parentheses](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0032-longest-valid-parentheses) |
 | [2104-sum-of-subarray-ranges](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/2104-sum-of-subarray-ranges) |
 ## Monotonic Stack
 |  |
@@ -167,6 +169,7 @@
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0022-generate-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0032-longest-valid-parentheses) |
 | [0451-sort-characters-by-frequency](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0451-sort-characters-by-frequency) |
 | [0721-accounts-merge](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0721-accounts-merge) |
 | [1903-largest-odd-number-in-string](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/1903-largest-odd-number-in-string) |
@@ -235,4 +238,5 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0022-generate-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0032-longest-valid-parentheses) |
 <!---LeetCode Topics End-->
