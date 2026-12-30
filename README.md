@@ -18,6 +18,7 @@
 | [0022-generate-parentheses](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0042-trapping-rain-water) |
+| [0044-wildcard-matching](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0044-wildcard-matching) |
 | [0062-unique-paths](https://github.com/MSD-ui/LeetCode-0xDEAD/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/MSD-ui/LeetCode-0xDEAD/tree/master/0063-unique-paths-ii) |
 | [0279-perfect-squares](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0279-perfect-squares) |
@@ -174,6 +175,7 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0032-longest-valid-parentheses) |
+| [0044-wildcard-matching](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0044-wildcard-matching) |
 | [0451-sort-characters-by-frequency](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0451-sort-characters-by-frequency) |
 | [0721-accounts-merge](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0721-accounts-merge) |
 | [1903-largest-odd-number-in-string](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/1903-largest-odd-number-in-string) |
@@ -184,6 +186,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0044-wildcard-matching](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0044-wildcard-matching) |
 | [1903-largest-odd-number-in-string](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/1903-largest-odd-number-in-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3849-maximum-bitwise-xor-after-rearrangement](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/3849-maximum-bitwise-xor-after-rearrangement) |
@@ -244,4 +247,8 @@
 | ------- |
 | [0022-generate-parentheses](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0032-longest-valid-parentheses) |
+## Recursion
+|  |
+| ------- |
+| [0044-wildcard-matching](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0044-wildcard-matching) |
 <!---LeetCode Topics End-->
