@@ -99,6 +99,7 @@
 | [0787-cheapest-flights-within-k-stops](https://github.com/MSD-ui/LeetCode-0xDEAD/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
+| [1791-find-center-of-star-graph](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/1791-find-center-of-star-graph) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/MSD-ui/LeetCode-0xDEAD/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2374-node-with-highest-edge-score](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/2374-node-with-highest-edge-score) |
 ## Heap (Priority Queue)
