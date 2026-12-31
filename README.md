@@ -6,6 +6,7 @@
 ## Math
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0050-powx-n) |
 | [0062-unique-paths](https://github.com/MSD-ui/LeetCode-0xDEAD/tree/master/0062-unique-paths) |
 | [0279-perfect-squares](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0279-perfect-squares) |
 | [0368-largest-divisible-subset](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0368-largest-divisible-subset) |
@@ -258,4 +259,5 @@
 |  |
 | ------- |
 | [0044-wildcard-matching](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0044-wildcard-matching) |
+| [0050-powx-n](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0050-powx-n) |
 <!---LeetCode Topics End-->
