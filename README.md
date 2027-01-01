@@ -231,6 +231,7 @@
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0278-first-bad-version](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0278-first-bad-version) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0653-two-sum-iv-input-is-a-bst) |
 ## Binary Tree
 |  |
@@ -260,4 +261,8 @@
 | ------- |
 | [0044-wildcard-matching](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0044-wildcard-matching) |
 | [0050-powx-n](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0050-powx-n) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/darshan-bambhaniya17/LeetCode-0xDEAD/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
